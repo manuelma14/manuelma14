@@ -51,8 +51,8 @@
   Modular object-oriented development of a hospital management system with assistant robots. Manual dynamic memory management, automated builds via `Makefile`, exception handling, data persistence in relational databases (**SQLite / SQL**), design pattern implementation, and technical documentation generation with **Doxygen**.
 
 - [Algorithms & Data Structures (Java)](https://github.com/manuelma14/algoritmos-y-estructuras-de-datos)  
-  From-scratch implementation and performance analysis of linear data structures (array-based and doubly-linked *Deque*, *CircularBuffer*), decoupled messaging patterns (*Publish-Subscribe*), object-oriented simulations, empirical sorting algorithm benchmarks (*SortCompare*), and unit testing suites with **JUnit**.
-
+  From-scratch implementation and performance analysis of linear data structures (array-based and doubly-linked *Deque*, *CircularBuffer*), decoupled messaging patterns (*Publish-Subscribe*), object-oriented simulations, empirical sorting algorithm benchmarks.
+  
 - [Operating Systems (C / Linux)](https://github.com/manuelma14/sistemas-operativos)  
   Systems programming in C under POSIX/Linux environments: process management and synchronization (`fork`, `exec`, `wait`), file handling and recursive directory traversal, pipes/redirections, and dynamic data structures.
 
