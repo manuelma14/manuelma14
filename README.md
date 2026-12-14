@@ -34,7 +34,7 @@
   Development of nodes and reactive systems in C++ on ROS 2: teleoperation with contact sensors (*bumper*), person and object tracking using 2D/3D vision and laser obstacle avoidance, autonomous navigation with **Nav2** managed by Finite State Machines (**FSM**), and complex missions using **Behavior Trees**.
 
 - [Unibotics – Mobile Robotics in Python](https://github.com/manuelma14/unibotics-manuelma)  
-  Simulation-based implementation of autonomous navigation and perception algorithms in Python: FSM-based coverage (*basic-vacuum-cleaner*), line following (*follow-line*), obstacle avoidance (*obstacle-avoidance*), global path planning (*global-nav*), laser mapping (*laser-mapping*), and localization via **Adaptive Monte Carlo Localization (AMCL)**.
+  Simulation-based implementation of autonomous navigation and perception algorithms in Python: FSM-based coverage, line following, obstacle avoidance, global path planning, laser mapping, and localization via **Adaptive Monte Carlo Localization (AMCL)**.
 
 - [Sensors & Actuators (Arduino)](https://github.com/manuelma14/sensores-actuadores)  
   Microcontroller programming and hardware integration of digital and analog peripherals: actuator control (servomotors, RGB LED) and sensor data acquisition (ultrasonic, encoder, humidity, force, presence, push-button, and *reed switch*).
