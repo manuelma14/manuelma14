@@ -23,6 +23,18 @@
 ![Shell Script](https://img.shields.io/badge/Shell_Script-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
 ![XML](https://img.shields.io/badge/XML-FF6600?style=for-the-badge&logo=xml&logoColor=white)
 
+<p>
+  <img src="https://skillicons.dev/icons?i=c" width="56" height="56" alt="C" />
+  <img src="https://skillicons.dev/icons?i=cpp" width="56" height="56" alt="C++" />
+  <img src="https://skillicons.dev/icons?i=python" width="56" height="56" alt="Python" />
+  <img src="https://skillicons.dev/icons?i=java" width="56" height="56" alt="Java" />
+  <img src="https://skillicons.dev/icons?i=ros" width="56" height="56" alt="ROS 2" />
+  <img src="https://skillicons.dev/icons?i=arduino" width="56" height="56" alt="Arduino" />
+  <img src="https://skillicons.dev/icons?i=matlab" width="56" height="56" alt="MATLAB" />
+  <img src="https://skillicons.dev/icons?i=linux" width="56" height="56" alt="Linux" />
+  <img src="https://skillicons.dev/icons?i=git" width="56" height="56" alt="Git" />
+  <img src="https://skillicons.dev/icons?i=bash" width="56" height="56" alt="Shell Script" />
+</p>
 
 ---
 
