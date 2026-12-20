@@ -11,29 +11,33 @@
 
 ## <img width="35" height="35" valign="middle" alt="tech" src="https://github.com/user-attachments/assets/1254abad-3e9e-4a69-a8fd-e9585fc2cfd2" /> Tech Stack & Tools
 
+<!--   
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![ROS 2](https://img.shields.io/badge/ROS%202-22314E?style=for-the-badge&logo=ros&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-22314E?style=for-the-badge&logo=linux&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Shell Script](https://img.shields.io/badge/Shell_Script-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![XML](https://img.shields.io/badge/XML-FF6600?style=for-the-badge&logo=xml&logoColor=white)
+-->
 
 <p>
   <img src="https://skillicons.dev/icons?i=c" width="56" height="56" alt="C" />
   <img src="https://skillicons.dev/icons?i=cpp" width="56" height="56" alt="C++" />
+  <img src="https://skillicons.dev/icons?i=arduino" width="56" height="56" alt="Arduino" />
+  <img src="https://skillicons.dev/icons?i=git" width="56" height="56" alt="Git" />
+  <img src="https://skills-icons.vercel.app/api/icons?i=esp32" width="56" height="56" alt="ESP32" />
   <img src="https://skillicons.dev/icons?i=python" width="56" height="56" alt="Python" />
   <img src="https://skillicons.dev/icons?i=java" width="56" height="56" alt="Java" />
   <img src="https://skillicons.dev/icons?i=ros" width="56" height="56" alt="ROS 2" />
-  <img src="https://skillicons.dev/icons?i=arduino" width="56" height="56" alt="Arduino" />
   <img src="https://skillicons.dev/icons?i=matlab" width="56" height="56" alt="MATLAB" />
-  <img src="https://skillicons.dev/icons?i=linux" width="56" height="56" alt="Linux" />
-  <img src="https://skillicons.dev/icons?i=git" width="56" height="56" alt="Git" />
   <img src="https://skillicons.dev/icons?i=bash" width="56" height="56" alt="Shell Script" />
+  <img src="https://skillicons.dev/icons?i=linux" width="56" height="56" alt="Linux" />
+  <img src="https://skillicons.dev/icons?i=sqlite" width="56" height="56" alt="SQLite" />
+  <img src="https://skills-icons.vercel.app/api/icons?i=xml" width="56" height="56" alt="XML" />
 </p>
 
 ---
