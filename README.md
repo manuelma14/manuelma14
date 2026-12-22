@@ -11,19 +11,6 @@
 
 ## <img width="35" height="35" valign="middle" alt="tech" src="https://github.com/user-attachments/assets/1254abad-3e9e-4a69-a8fd-e9585fc2cfd2" /> Tech Stack & Tools
 
-<!--   
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![ROS 2](https://img.shields.io/badge/ROS%202-22314E?style=for-the-badge&logo=ros&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-22314E?style=for-the-badge&logo=linux&logoColor=white)
-![Shell Script](https://img.shields.io/badge/Shell_Script-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
--->
-
 <p>
   <img src="https://skillicons.dev/icons?i=c" width="56" height="56" alt="C" />
   <img src="https://skillicons.dev/icons?i=cpp" width="56" height="56" alt="C++" />
@@ -43,6 +30,17 @@
 ---
 
 ## <img width="35" height="35" valign="middle" alt="archives" src="https://github.com/user-attachments/assets/1f1b783d-b009-48f3-b698-5c3f596a8b08" /> Projects & Technical Background
+
+### <img width="35" height="35" valign="middle" alt="projects" src="https://github.com/user-attachments/assets/ddbb621f-3127-464c-ae4c-a7ac0ba1dfa8" /> Projects
+
+- [latZero — FollowLine & IoT](https://github.com/manuelma14/latZero)  
+  Line-following robot built on an Elegoo Smart Car platform, with the control firmware developed from scratch. An **Arduino UNO** running **FreeRTOS** handles the real-time control loop: IR line sensors feed a **PID controller** that drives the motors, while an HC-SR04 ultrasonic sensor watches for obstacles. An **ESP32** connected to the university WiFi (eduroam, WPA2-Enterprise) publishes telemetry over **MQTT** in JSON format, including the percentage of the lap with the line in sight. The robot completes the circuit in **9.5 seconds** with the line visible **≈91 %** of the time.
+
+- [Vending Machine (Arduino)](https://github.com/manuelma14/maquina-expendedora)  
+  Embedded system that simulates a vending machine on **Arduino**, built around a **finite state machine (FSM)** that manages product selection, payment and dispensing. It uses **hardware interrupts** for the push-button and joystick, **non-blocking timing** so the system never freezes waiting, and the **AVR watchdog** to recover from unexpected hangs. Temperature and humidity are monitored with a **DHT11** sensor and product delivery is verified with an **HC-SR04** ultrasonic sensor.
+
+---
+
 
 ### <img width="35" height="35" valign="middle" alt="robot" src="https://github.com/user-attachments/assets/647040e6-472c-4074-b105-e3b5ba0608bf" /> Robotics & Control
 
